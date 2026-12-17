@@ -1,0 +1,11 @@
+# Этап 3: здесь будет полноценный CI/CD workflow.
+# Пока доступен только ручной запуск этого информационного job.
+name: TechStore CI-CD (planned)
+on:
+  workflow_dispatch:
+jobs:
+  stage-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: CI/CD setup is planned for stage 3
+        run: echo "Тесты готовы. Интеграция GitHub Actions будет добавлена на этапе 3."
